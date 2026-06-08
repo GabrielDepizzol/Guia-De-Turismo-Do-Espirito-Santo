@@ -1,0 +1,511 @@
+body{
+    padding: 20px;
+    background-color:antiquewhite
+}
+
+.introducao h1{
+    color: black;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.introducao h2{
+    color: black;
+    font-size: 50px;
+    text-align: justify;
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+.introducao p{
+    color: black;
+    font-size: 20px;
+    text-align: justify;
+    margin-top: 0px;
+}
+
+.introducao img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 700px;
+    height: 500px;
+    border: 5px solid black;
+}
+
+
+.convento h2 {
+    color: black;
+    margin-bottom: 5px;
+    font-size: 40px;
+}
+
+.convento h3 {
+    color: black;
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 30px;
+}
+
+.convento p {
+    color: black;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.convento img {
+    display:inline;
+    margin-left: auto;
+    margin-right: auto;
+    width: 800px;
+    height: 500px;
+    border: 5px solid black;
+    margin-bottom: 20px;
+}
+
+.praia h2{
+    color: black;
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 30px;
+}
+
+.praia p{
+    color: black;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.praia img{
+   display: inline;
+   margin-left:auto ;
+   margin-right:auto ;
+   width: 700px;
+   height: 500px;
+   margin-bottom:20px;
+   border: 5px solid black
+}
+
+.praia .link-camburi {  
+    color: black;         
+}
+
+.praia .link-camburi h2 {
+    cursor: pointer;
+}
+
+
+.d-martins h2{ 
+    color: black;
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 30px;
+}
+.d-martins p{
+    color: black;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.d-martins img{
+    display: inline;
+    margin-left: auto;
+    margin-right: auto;
+    width: 700px;
+    height: 500px;
+    margin-bottom: 20px;
+    border: 5px solid black;
+}
+
+.d-martins .link-domingos {  
+    color: black;         
+}
+
+.d-martins .link-domingos h2 {
+    cursor: pointer;
+}
+
+
+.anchieta h2{
+    color: black;
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 30px;
+}
+
+.anchieta p{
+    color: black;
+    margin-top: 0;
+    font-size: 20px;
+}
+.anchieta img{
+    display: inline;
+    margin-left: auto;
+    margin-right: auto;
+    width: 700px;
+    height: 500px;
+    margin-bottom: 20px;
+    border: 5px solid black;
+}
+
+.anchieta .link-anchieta {  
+    color: black;         
+}
+
+.anchieta .link-anchieta h2 {
+    cursor: pointer;
+}
+
+.santa-teresa h2{
+    color: black;
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 30px;
+}
+
+.santa-teresa p{
+    color: black;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.santa-teresa img{
+    display: inline;
+    margin-left: auto;
+    margin-right: auto;
+    width: 700px;
+    height: 500px;
+    margin-bottom: 20px;
+    border: 5px solid black;
+}
+
+.santa-teresa .link-teresa {  
+    color: black;         
+}
+
+.santa-teresa .link-teresa h2 {
+    cursor: pointer;
+}
+
+.tabela body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.tabela h1{
+    margin-top: 0px;
+    color: #2c3e50;
+}
+
+.tabela table{
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.tabela th, td{
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+.tabela th{
+    background-color: #a67c52;
+    color: white;
+}
+
+.tabela tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+.tabela tr:hover{
+    background-color: #d6eaf8;
+    transition: 0.3s;
+}
+
+.formulario h2{
+    margin-top: 0px;
+    color: #5a4a3f;
+}
+
+.formulario .form-contato{
+    width: 60%;
+    margin: 20px auto;
+    background-color: #fffaf0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.formulario .form-contato label{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #5a4a3f;
+}
+
+.formulario .form-contato input, .form-contato textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.formulario .form-contato button{
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    background-color: #a67c52;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.formulario.form-contato button:hover {
+    background-color: #8b5e3c;
+    transition: 0.3s;
+}
+
+.rodape {
+    background-color: #5a4a3f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* ===========================
+   BOTÃO MODO ESCURO
+   =========================== */
+
+#btn-dark-mode {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background-color: #5a4a3f;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: background-color 0.3s, transform 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#btn-dark-mode:hover {
+  background-color: #a67c52;
+  transform: scale(1.1);
+}
+
+
+/* ===========================
+   MODO ESCURO
+   =========================== */
+
+body.dark-mode {
+  background-color: #1a1a1a !important;
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .navbar {
+  background-color: #2c1f14 !important;
+}
+
+body.dark-mode .navbar-brand,
+body.dark-mode .nav-link {
+  color: #f0d9b5 !important;
+}
+
+body.dark-mode .introducao h1,
+body.dark-mode .introducao h2,
+body.dark-mode .introducao p,
+body.dark-mode .convento h2,
+body.dark-mode .convento h3,
+body.dark-mode .convento p,
+body.dark-mode .praia h2,
+body.dark-mode .praia p,
+body.dark-mode .d-martins h2,
+body.dark-mode .d-martins p,
+body.dark-mode .anchieta h2,
+body.dark-mode .anchieta p,
+body.dark-mode .santa-teresa h2,
+body.dark-mode .santa-teresa p {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .praia .link-camburi,
+body.dark-mode .d-martins .link-domingos,
+body.dark-mode .anchieta .link-anchieta,
+body.dark-mode .santa-teresa .link-teresa {
+  color: #f0d9b5 !important;
+}
+
+body.dark-mode .tabela h1 {
+  color: #f0d9b5 !important;
+}
+
+body.dark-mode .tabela table {
+  background-color: #2a2a2a !important;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+body.dark-mode .tabela th {
+  background-color: #6b4c2e !important;
+}
+
+body.dark-mode .tabela td {
+  color: #e0e0e0 !important;
+  border-color: #444 !important;
+}
+
+body.dark-mode .tabela tr:nth-child(even) {
+  background-color: #333 !important;
+}
+
+body.dark-mode .tabela tr:hover {
+  background-color: #3a3a5c !important;
+}
+
+body.dark-mode .formulario h2 {
+  color: #f0d9b5 !important;
+}
+
+body.dark-mode .formulario .form-contato {
+  background-color: #2a2a2a !important;
+  box-shadow: 0 0 8px rgba(0,0,0,0.4);
+}
+
+body.dark-mode .formulario .form-contato label {
+  color: #f0d9b5 !important;
+}
+
+body.dark-mode .formulario .form-contato input,
+body.dark-mode .formulario .form-contato textarea {
+  background-color: #3a3a3a !important;
+  color: #e0e0e0 !important;
+  border-color: #555 !important;
+}
+
+body.dark-mode .rodape {
+  background-color: #111 !important;
+  color: #aaa !important;
+}
+
+body.dark-mode #btn-dark-mode {
+  background-color: #a67c52;
+}
+
+
+
+/* ===========================
+   POP-UP DE BOAS-VINDAS
+   =========================== */
+
+#popup-boas-vindas {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: popup-fundo-entrada 0.4s ease;
+}
+
+#popup-conteudo {
+  background-color: #fffaf0;
+  border-radius: 16px;
+  padding: 40px 36px;
+  max-width: 480px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+  animation: popup-entrada 0.4s ease;
+}
+
+#popup-icone {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+#popup-conteudo h2 {
+  color: #5a4a3f;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+#popup-conteudo p {
+  color: #6b5a50;
+  font-size: 16px;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+#popup-fechar {
+  background-color: #a67c52;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#popup-fechar:hover {
+  background-color: #8b5e3c;
+  transform: scale(1.04);
+}
+
+@keyframes popup-fundo-entrada {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes popup-entrada {
+  from { opacity: 0; transform: scale(0.85) translateY(-20px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+#popup-boas-vindas.popup-saindo {
+  animation: popup-fundo-saida 0.4s ease forwards;
+}
+
+#popup-boas-vindas.popup-saindo #popup-conteudo {
+  animation: popup-saida 0.4s ease forwards;
+}
+
+@keyframes popup-fundo-saida {
+  to { opacity: 0; }
+}
+
+@keyframes popup-saida {
+  to { opacity: 0; transform: scale(0.85) translateY(-20px); }
+}
+
+body.dark-mode #popup-conteudo {
+  background-color: #2a2a2a;
+}
+
+body.dark-mode #popup-conteudo h2 {
+  color: #f0d9b5;
+}
+
+body.dark-mode #popup-conteudo p {
+  color: #ccc;
+}
